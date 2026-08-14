@@ -1,0 +1,28 @@
+# Environment / secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime state / caches (personal data, not code)
+*.cache-*
+.cache-*
+~/.markus_tasks.json
+~/.markus_memory.json
+
+# Large/binary model + voice assets - not source code, and too big for git.
+# Download instructions are in README.md.
+wake_word/*.onnx
+voices/*.onnx
+voices/*.onnx.json
+
+# OS cruft
+.DS_Store
+Thumbs.db

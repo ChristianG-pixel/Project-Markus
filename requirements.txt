@@ -1,0 +1,11 @@
+openwakeword
+pyaudio
+numpy
+faster-whisper
+anthropic
+Pillow
+customtkinter
+spotipy
+requests
+aiohttp
+python-aidot

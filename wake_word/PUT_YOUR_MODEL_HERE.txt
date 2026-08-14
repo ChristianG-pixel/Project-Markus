@@ -1,0 +1,6 @@
+Drag your trained wake word model into this folder (e.g. wherever you
+downloaded or trained your custom wake word .onnx file).
+
+Move (don't just copy, to avoid a stray duplicate) it into this
+wake_word\ folder. Once it's here, delete this text file — install.sh
+and the README instructions just look for any *.onnx file in this folder.

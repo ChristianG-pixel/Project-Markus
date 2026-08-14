@@ -1,0 +1,8 @@
+Download a Piper voice from https://github.com/rhasspy/piper (e.g.
+en_US-lessac-medium) and put BOTH files here:
+
+  en_US-lessac-medium.onnx
+  en_US-lessac-medium.onnx.json
+
+Once they're here, delete this text file — install.sh and the README
+instructions just look for any *.onnx file in this folder.
